@@ -65,7 +65,7 @@ const getServicesForCarType = (carType: string) => {
         image: "/RubbingWaxDryclean.png",
         title: "Rubbing + 3M Wax + Dry Cleaning + Exterior Foam Wash",
         description: "Complete car care – inside and out.",
-        price: "₹1999",
+        price: "₹2099",
         details: [
           "Full Body Rubbing & Buffing (Rotary Machine)",
           "3M Wax Polish",
@@ -123,7 +123,7 @@ const getServicesForCarType = (carType: string) => {
         image: "/dryclean2.png",
         title: "Dry Cleaning",
         description: "Deep interior cleaning for seats, mats, roof, and dashboard.",
-        price: "₹799",
+        price: "₹999",
         details: [
           "Car Interior Dashboard Cleaning & Polishing",
           "Deep Clean & Shampoo Of Car Seats(Upholstery) Floor Mats , Seat Belts Cleaning , Roof Cleaning , Door Cleaning & Polishing",
@@ -197,7 +197,7 @@ const getServicesForCarType = (carType: string) => {
         image: "/RubbingWaxDryclean.png",
         title: "Rubbing + 3M Wax + Dry Cleaning + Exterior Foam Wash",
         description: "Complete car care – inside and out.",
-        price: "₹1999",
+        price: "₹2099",
         details: [
           "Full Body Rubbing & Buffing (Rotary Machine)",
           "3M Wax Polish",
@@ -268,7 +268,7 @@ const getServicesForCarType = (carType: string) => {
         image: "/dryclean2.png",
         title: "Dry Cleaning",
         description: "Deep interior cleaning for seats, mats, roof, and dashboard.",
-        price: "₹799",
+        price: "₹999",
         details: [
           "Car Interior Dashboard Cleaning & Polishing",
           "Deep Clean & Shampoo Of Car Seats (Upholstery)",
@@ -346,7 +346,7 @@ const getServicesForCarType = (carType: string) => {
         image: "/RubbingWaxDryclean.png",
         title: "Rubbing + 3M Wax + Dry Cleaning + Exterior Foam Wash",
         description: "Complete car care – inside and out.",
-        price: "₹2199",
+        price: "₹2399",
         details: [
           "Full Body Rubbing & Buffing (Rotary Machine)",
           "3M Wax Polish",
@@ -372,7 +372,7 @@ const getServicesForCarType = (carType: string) => {
         image: "/RubbingDryclean1.png",
         title: "Rubbing + Dry Cleaning + Exterior Foam Wash",
         description: "Exterior polish + full interior dry cleaning.",
-        price: "₹1899",
+        price: "₹1999",
         details: [
           "Full Body Rubbing & Buffing (Rotary Machine)",
           "Exterior Foam Shampoo Wash",
@@ -417,7 +417,7 @@ const getServicesForCarType = (carType: string) => {
         image: "/dryclean2.png",
         title: "Dry Cleaning",
         description: "Deep interior cleaning for seats, mats, roof, and dashboard.",
-        price: "₹899",
+        price: "₹1099",
         details: [
           "Car Interior Dashboard Cleaning & Polishing",
           "Deep Clean & Shampoo Of Car Seats (Upholstery)",
@@ -495,7 +495,7 @@ const getServicesForCarType = (carType: string) => {
         image: "/RubbingWaxDryclean.png",
         title: "Rubbing + 3M Wax + Dry Cleaning + Exterior Foam Wash",
         description: "Complete car care – inside and out.",
-        price: "₹2199",
+        price: "₹2399",
         details: [
           "Full Body Rubbing & Buffing (Rotary Machine)",
           "3M Wax Polish",
@@ -521,7 +521,7 @@ const getServicesForCarType = (carType: string) => {
         image: "/RubbingDryclean1.png",
         title: "Rubbing + Dry Cleaning + Exterior Foam Wash",
         description: "Exterior polish + full interior dry cleaning.",
-        price: "₹1899",
+        price: "₹1999",
         details: [
           "Full Body Rubbing & Buffing (Rotary Machine)",
           "Exterior Foam Shampoo Wash",
@@ -566,7 +566,7 @@ const getServicesForCarType = (carType: string) => {
         image: "/dryclean2.png",
         title: "Dry Cleaning",
         description: "Deep interior cleaning for seats, mats, roof, and dashboard.",
-        price: "₹899",
+        price: "₹1099",
         details: [
           "Car Interior Dashboard Cleaning & Polishing",
           "Deep Clean & Shampoo Of Car Seats (Upholstery)",
