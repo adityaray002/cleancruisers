@@ -8,6 +8,8 @@ import Index from "./pages/Index";
 import Booking from "./pages/Booking";
 import Auth from "./pages/Auth";
 import NotFound from "./pages/NotFound";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import DeleteAccount from "./pages/DeleteAccount";
 import MonthlyPricing from "./pages/MonthlyPricing";
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
@@ -78,6 +80,8 @@ return (
           <Route path="/car-wash-in-:city/" element={<DynamicLocationPage />} />
           {/* Not linked from header/homepage yet — direct URL only, per request. Link it in once approved. */}
           <Route path="/car-wash-price-calculator" element={<CarWashPriceCalculator />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/delete-account" element={<DeleteAccount />} />
 
           <Route path="/admin/*" element={<AdminAuthProvider><Outlet /></AdminAuthProvider>}>
             <Route path="login" element={<AdminLogin />} />

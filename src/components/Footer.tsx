@@ -83,6 +83,10 @@ const Footer = () => {
       {/* Copyright */}
       <div className="border-t border-gray-700 mt-10 pt-6 text-center text-xs text-gray-500">
         © 2025 CleanCruisers. All rights reserved.
+        <span className="mx-2">·</span>
+        <a href="/privacy-policy" className="hover:text-white">Privacy Policy</a>
+        <span className="mx-2">·</span>
+        <a href="/delete-account" className="hover:text-white">Delete account</a>
       </div>
     </footer>
   );
