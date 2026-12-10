@@ -2,6 +2,12 @@
   command = "npm run build"
   publish = "dist"
 
+# GST invoice links sent to customers: the PDF comes from the ShineStaff server.
+[[redirects]]
+  from = "/invoice/:code"
+  to = "https://shinestaff-backend.onrender.com/api/app/v1/i/:code"
+  status = 200
+
 [[redirects]]
   from = "/*"
   to = "/index.html"

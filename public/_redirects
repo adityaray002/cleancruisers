@@ -1,1 +1,3 @@
+# GST invoice links sent to customers: the PDF comes from the ShineStaff server.
+/invoice/:code    https://shinestaff-backend.onrender.com/api/app/v1/i/:code    200
 /*    /index.html   200
